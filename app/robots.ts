@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/private/',
         },
-        sitemap: 'https://www.3dfencing.com/sitemap.xml',
+        sitemap: 'https://jimenezjunkremoval.com/sitemap.xml',
     };
 }
