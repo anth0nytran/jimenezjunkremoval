@@ -21,7 +21,7 @@ export default function Hero() {
       {/* Background image + overlay */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero_background.png"
+          src="/images/junkremovalhero.jpg"
           alt="Junk removal truck in Pasadena Texas serving the Greater Houston area"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
